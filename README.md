@@ -98,6 +98,6 @@ NODE_ENV=production npm start
 
 ## 7. Team / Student Details
 
-- **Project**: CAPACITI AI Skills Acceleration
-- **Repository**: `AI-Productivity-Assistant`
-- **Student / Team Names**: `[Add Student or Team Member Names Here]`
+- **Project**: CAPACITI AI Skills Acceleration "Cadence"
+- **Repository**: `Dashboard`
+- **Student / Team Names**: `Sahil Singh`
