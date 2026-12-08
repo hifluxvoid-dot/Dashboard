@@ -1,0 +1,6 @@
+{
+  "name": "AI Workplace Productivity Assistant",
+  "description": "An integrated workplace productivity dashboard with five AI tools: Smart Email Generator, Meeting Notes Summarizer, AI Task Planner, AI Research Assistant, and AI Chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
